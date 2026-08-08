@@ -1,0 +1,52 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/generated data and output folders
+Output/
+Output - Copy/
+Output - Copy (2)/
+Output NDVI asli/
+Output pix2pix/
+NDVI Sintesis/Output/
+**/Output/
+**/Gambar/
+
+# Large model/data artifacts
+*.pt
+*.pth
+*.onnx
+*.h5
+*.weights
+*.joblib
+*.pkl
+*.model
+*.bin
+*.zip
+*.rar
+*.7z
+
+# Image/media outputs
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.gif
+*.webp
+
+# Logs and OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
